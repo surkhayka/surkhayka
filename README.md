@@ -1,4 +1,5 @@
 - [Apogee #693 — Reduced live summary redraws and fixed tab switching](https://github.com/darshi1337/apogee/pull/693)
 - [Apogee #677 — Reduced unnecessary stream cleanup scheduling](https://github.com/darshi1337/apogee/pull/677)
 - [Apogee #665 — Fixed popup labels reverting to English](https://github.com/darshi1337/apogee/pull/665)
+- [Kensaku #248 — Built a cross-platform download page](https://github.com/yjid/kensaku/pull/248)
 - [Kensaku #139 — Improved Markdown search and previews](https://github.com/yjid/kensaku/pull/139)
