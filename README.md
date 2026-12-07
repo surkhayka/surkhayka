@@ -1,3 +1,4 @@
+- [RapidFuzz #517 — Documented Unicode normalization for fuzzy matching](https://github.com/rapidfuzz/RapidFuzz/pull/517)
 - [DeepTutor #3158 — Fixed live Notebook code block theming and brought four routes within their JS bundle budgets](https://github.com/HKUDS/DeepTutor/pull/3158)
 - [Apogee #693 — Reduced live summary redraws and fixed tab switching](https://github.com/darshi1337/apogee/pull/693)
 - [Apogee #677 — Reduced unnecessary stream cleanup scheduling](https://github.com/darshi1337/apogee/pull/677)
